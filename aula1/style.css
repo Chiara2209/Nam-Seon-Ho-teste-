@@ -1,5 +1,20 @@
 body {
     text-align: center;
+    color: black;
+    background-color: white;
+}
+
+h1{
+    color: goldenrod;
+}
+
+img.dohwan {
+    background-color: chocolate;
+
+}
+
+h2 {
+    color: goldenrod;
 }
 
 a.a1 {
@@ -7,3 +22,6 @@ a.a1 {
     color: black;
 }
 
+a {
+    color: white;
+}
